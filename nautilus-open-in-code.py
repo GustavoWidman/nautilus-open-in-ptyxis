@@ -5,7 +5,7 @@ import urllib.parse
 
 from gi import require_version
 
-require_version("Nautilus", "4.0")
+require_version("Nautilus", "4.1")
 require_version("Gtk", "4.0")
 
 VSCODE_NAME = "com.visualstudio.code"
