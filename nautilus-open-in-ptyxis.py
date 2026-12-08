@@ -5,11 +5,7 @@ import urllib.parse
 
 from gi import require_version
 
-try:
-    require_version("Nautilus", "4.1")
-except ValueError:
-    require_version("Nautilus", "4.0")
-
+require_version("Nautilus", "4.1")
 require_version("Gtk", "4.0")
 
 TERMINAL_NAME = "app.devsuite.Ptyxis"
